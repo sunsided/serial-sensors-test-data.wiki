@@ -1,1 +1,1 @@
-Welcome to the serial-sensors-test-data wiki!
+This wiki contains (some) information about the sensor data. Please see the sidebar for relevant pages.
